@@ -3,6 +3,7 @@ Privacy Policy
 Your privacy is important to us. This privacy policy explains how we handle information in our checkers game.
 
 1. information Collection 
+
 We do not collect, store, or share any personally identifiable information from our users. Our game is designed to operate without the need for personal data.
 
 2. In-App Purchases
